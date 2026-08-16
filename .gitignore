@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+data/DataCoSupplyChainDataset.csv
+data/supply_chain_clean.csv
+models/*.pkl
+.ipynb_checkpoints/
+.DS_Store
+venv/
