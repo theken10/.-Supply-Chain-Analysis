@@ -1,0 +1,58 @@
+=== Supply Chain KPI Report ===
+
+Total orders analyzed: 65,752
+Total order lines: 180,519
+On-time delivery rate: 45.17%
+Order fulfillment rate: 43.82%
+Average shipping delay vs. schedule: 0.54 days
+Total sales: $36,784,735
+Total profit: $3,966,903
+
+--- Top 10 categories by profit ---
+                       total_sales   total_profit  avg_margin_pct  order_count
+Category Name                                                                 
+Fishing               6.929654e+06  756220.767190       10.912822        15164
+Cleats                4.431943e+06  494636.919791       11.186017        20386
+Camping & Hiking      4.118426e+06  427455.568106       10.379101        12299
+Cardio Equipment      3.694843e+06  383011.098485       10.621972        11355
+Women's Apparel       3.147800e+06  350421.029567       11.000263        17869
+Water Sports          3.113845e+06  325146.960038       10.447373        13758
+Indoor/Outdoor Games  2.888994e+06  318451.430554       11.132587        16623
+Men's Footwear        2.891758e+06  311902.820214       10.785925        18783
+Shop By Sport         1.309522e+06  129813.960315       10.089248        10136
+Computers             6.630000e+05   69656.810171       10.506306          442
+
+--- Performance by region ---
+                  total_sales   total_profit  late_delivery_rate  order_count
+Order Region                                                                 
+Western Europe   5.894381e+06  625446.080548            0.558486        10010
+Central America  5.665712e+06  616341.570651            0.547546         9396
+South America    2.960881e+06  335154.400817            0.543087         4979
+Northern Europe  2.155831e+06  233450.600647            0.540441         3716
+Southern Europe  2.047919e+06  230829.229883            0.543845         3543
+Oceania          2.016654e+06  201478.020484            0.540205         4362
+Southeast Asia   1.932496e+06  211342.819786            0.555299         4356
+Caribbean        1.651019e+06  171825.640024            0.530777         2806
+West of USA      1.571416e+06  164940.660455            0.539597         2667
+South Asia       1.553681e+06  165703.900124            0.562670         3335
+Eastern Asia     1.486401e+06  147368.010614            0.543269         3318
+East of USA      1.371112e+06  156263.300194            0.556616         2323
+West Asia        1.174672e+06  118815.410047            0.552837         2022
+US Center        1.151356e+06  131094.229875            0.552404         1935
+South of  USA    7.857839e+05   88114.879898            0.557726         1345
+Eastern Europe   7.742666e+05   79717.049920            0.556633         1292
+West Africa      7.279512e+05   80030.270031            0.528409         1223
+North Africa     6.347522e+05   64599.860009            0.545173         1064
+East Africa      3.762349e+05   43167.729927            0.559395          613
+Central Africa   3.272630e+05   33447.269960            0.579606          556
+Southern Africa  2.282516e+05   30826.050146            0.533276          398
+Canada           1.868610e+05   23900.709960            0.488008          309
+Central Asia     1.098399e+05   13045.280051            0.553345          184
+
+--- Performance by shipping mode ---
+                avg_scheduled_days  late_delivery_rate  order_count
+Shipping Mode                                                      
+Standard Class                 4.0            0.380717        39324
+Second Class                   2.0            0.766328        12778
+First Class                    1.0            0.953225        10079
+Same Day                       0.0            0.457430         3571
